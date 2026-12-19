@@ -36,10 +36,13 @@ checksum = "sha256:e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f
 url = "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip"
 
 [[tools."npm:@semantic-release/exec"]]
-version = "7.1.0"
-aube = { path = ".mise/locks/mise.release/npm-semantic-release-exec/7.1.0", digest = "sha256:32affe35ee33cd3a1527e7672f7d4f2bd63327191f6700eb9b717390c32b34d5" }
+version = "8.0.1"
+aube = { path = ".mise/locks/mise.release/npm-semantic-release-exec/8.0.1", digest = "sha256:72c9c4106fbb06b726f5ebd2a56fd688a3f907d85891c6cdd4de2a75577080d4" }
 backend = "npm:@semantic-release/exec"
-specifiers = ["7.1.0"]
+specifiers = ["8.0.1"]
+
+[tools."npm:@semantic-release/exec".provenance]
+repository = "github.com/semantic-release/exec"
 
 [[tools."npm:conventional-changelog-conventionalcommits"]]
 version = "10.4.1"
