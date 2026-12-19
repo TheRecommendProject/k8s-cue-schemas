@@ -2,6 +2,6 @@
   "name": "mise-npm-install",
   "private": true,
   "dependencies": {
-    "@semantic-release/exec": "7.1.0"
+    "@semantic-release/exec": "8.0.1"
   }
 }
