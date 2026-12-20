@@ -42,10 +42,13 @@ backend = "npm:@semantic-release/exec"
 specifiers = ["7.1.0"]
 
 [[tools."npm:conventional-changelog-conventionalcommits"]]
-version = "10.4.1"
-aube = { path = ".mise/locks/mise.release/npm-conventional-changelog-conventionalcommits/10.4.1", digest = "sha256:0dfec6ef69b993cfc02da6b0d40d6f3a13824d3b8888823abd0e6e9bae3bf154" }
+version = "10.4.3"
+aube = { path = ".mise/locks/mise.release/npm-conventional-changelog-conventionalcommits/10.4.3", digest = "sha256:e4a10d9dbf78e3e6f32b3fb902f6fa5a612eb076815966b1efc66e91e5ebbd71" }
 backend = "npm:conventional-changelog-conventionalcommits"
-specifiers = ["10.4.1"]
+specifiers = ["10.4.3"]
+
+[tools."npm:conventional-changelog-conventionalcommits".provenance]
+repository = "github.com/conventional-changelog/conventional-changelog"
 
 [[tools."npm:semantic-release"]]
 version = "26.0.1"
